@@ -44,6 +44,7 @@ or release automation.
 
 ## Tracked Files Overview
 
+- `.versionrc.cjs`: Changelog headings and release settings.
 - `AGENTS.md`: AI coding agent instructions for this repository.
 - `done.txt`: Root completed task list placeholder for bootstrap workflows.
 - `inbox.txt.tuxedo-lock`: Blank Tuxedo inbox lock file created alongside todo.txt.
